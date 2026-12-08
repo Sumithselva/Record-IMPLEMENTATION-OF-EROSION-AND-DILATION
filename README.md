@@ -124,8 +124,7 @@ plt.show()
 
 - A text image containing characters is displayed.
 - The image serves as the input for morphological processing.
-
-<img width="628" height="397" alt="image" src="https://github.com/user-attachments/assets/6877b066-9e70-4917-a900-3bafa56cdc16" />
+<img width="620" height="392" alt="image" src="https://github.com/user-attachments/assets/78926157-e681-43d6-b3c9-cb15c5b6605b" />
 
 
 
@@ -135,8 +134,8 @@ plt.show()
 - Eroded image is displayed.
 - The thickness of the characters is reduced.
 - Object boundaries shrink inward.
+<img width="630" height="393" alt="image" src="https://github.com/user-attachments/assets/3dfacc8c-4e7e-42a5-9187-7d5feb87176c" />
 
-<img width="621" height="392" alt="image" src="https://github.com/user-attachments/assets/8d94d93a-a789-48db-b395-40ddc3602fe7" />
 
 
 
@@ -147,8 +146,8 @@ plt.show()
 - Dilated image is displayed.
 - The thickness of the characters increases.
 - Object boundaries expand outward.
+<img width="633" height="395" alt="image" src="https://github.com/user-attachments/assets/f4c59920-e529-4608-8189-36698de34f28" />
 
-<img width="620" height="392" alt="image" src="https://github.com/user-attachments/assets/c7cf02c3-be9c-4f1e-af74-aa9b33897755" />
 
 
 
